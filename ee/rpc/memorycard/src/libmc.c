@@ -142,7 +142,7 @@ static int* g_pType = NULL;
 static int* g_pFree = NULL;
 static int* g_pFormat = NULL;
 
-static int  endParameter[48];
+static int  endParameter[48] __attribute__((aligned(64)));
 static char curDir[1024];
 static sceMcTblGetDir g_fileInfoBuff __attribute__((aligned(64)));	// used by mcSetFileInfo and mcRename
 
