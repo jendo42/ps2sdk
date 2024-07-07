@@ -51,6 +51,7 @@ release-samples:
 	cp -f Makefile.iopglobal_sample $(SAMPLES_TARGET)/Makefile.iopglobal
 	cp -f ps2dev.cmake $(SHARE_TARGET)/ps2dev.cmake
 	cp -f ps2dev_iop.cmake $(SHARE_TARGET)/ps2dev_iop.cmake
+	cp -f ccache.cmake $(SHARE_TARGET)/ccache.cmake
 ifeq ($(IS_WINDOWS),1)
 	cp -f pkg-config.exe $(BIN_TARGET)/$(EE_TOOL_PREFIX)pkg-config
 else
