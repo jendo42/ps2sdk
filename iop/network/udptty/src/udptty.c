@@ -232,11 +232,11 @@ int _shutdown()
    final packet.  */
 static int udp_send(void *buf, size_t size)
 {
-    struct sockaddr_in peer;
-
-    peer.sin_family      = AF_INET;
-    peer.sin_port        = htons(18194);
-    peer.sin_addr.s_addr = inet_addr("255.255.255.255");
+    static const struct sockaddr_in peer = {
+        .sin_family      = AF_INET,
+        .sin_port        = htons(18194),
+        .sin_addr.s_addr = 0xFFFFFFFF
+    };
 
     lwip_sendto(udp_socket, buf, size, 0, (struct sockaddr *)&peer, sizeof(peer));
 
