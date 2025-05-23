@@ -51,6 +51,9 @@ extern void dma_wait_fast(void);
 /** Wait until the specified dma channel is ready. */
 extern int dma_channel_wait(int channel, int timeout);
 
+/** Set SPR address register for DMA channel **/
+int dma_set_sadr(int channel, u32 addr);
+
 /** 
  * Send packet2. 
  * Type chain/normal is choosen from packet2_t. 

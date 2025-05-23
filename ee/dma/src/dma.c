@@ -156,6 +156,16 @@ int dma_channel_wait(int channel, int timeout)
 
 }
 
+int dma_set_sadr(int channel, u32 addr)
+{
+	vu32 *reg = (vu32 *)dma_sadr[channel];
+	if (reg) {
+		*reg = DMA_SET_SADR(addr);
+		return 0;
+	}
+	return -1;
+}
+
 void dma_channel_send_packet2(packet2_t *packet2, int channel, u8 flush_cache)
 {
 	// dma_channel_send_chain does NOT flush all data that is "source chained"
