@@ -1,0 +1,19 @@
+<map id="common/include/libsecr&#45;common.h" name="common/include/libsecr&#45;common.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="282,5,441,46"/>
+<area shape="rect" id="Node000002" href="$secrman_8h.html" title=" " alt="" coords="300,94,423,135"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="364,62,364,94,359,94,359,62"/>
+<area shape="rect" id="Node000003" href="$iop_2memorycard_2mcman_2src_2irx__imports_8h_source.html" title=" " alt="" coords="189,183,350,223"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="332,147,292,184,288,180,328,143"/>
+<area shape="rect" id="Node000004" href="$mcman-internal_8h_source.html" title=" " alt="" coords="373,183,534,223"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="395,143,435,180,431,184,391,147"/>
+<area shape="rect" id="Node000005" href="$iop_2memorycard_2mcman_2src_2main_8c_source.html" title=" " alt="" coords="5,271,166,312"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="359,229,167,274,165,269,357,224"/>
+<area shape="rect" id="Node000006" href="$mcdev_8c_source.html" title=" " alt="" coords="189,271,350,312"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="399,233,312,273,310,268,397,228"/>
+<area shape="rect" id="Node000007" href="$mcsio2_8c_source.html" title=" " alt="" coords="373,271,534,312"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="456,239,456,271,451,271,451,239"/>
+<area shape="rect" id="Node000008" href="$ps1mc__fio_8c_source.html" title=" " alt="" coords="557,271,718,312"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="510,228,597,268,595,273,508,233"/>
+<area shape="rect" id="Node000009" href="$ps2mc__fio_8c_source.html" title=" " alt="" coords="741,271,902,312"/>
+<area shape="poly" id="edge8_Node000004_Node000009" title=" " alt="" coords="550,224,742,269,740,274,548,229"/>
+</map>

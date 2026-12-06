@@ -1,0 +1,21 @@
+<map id="usbmass_cmd" name="usbmass_cmd">
+<area shape="rect" id="Node000001" title=" " alt="" coords="485,183,591,208"/>
+<area shape="rect" id="Node000002" href="$struct__mass__dev.html" title=" " alt="" coords="376,94,465,120"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="451,127,523,180,520,184,448,131"/>
+<area shape="rect" id="Node000003" href="$usbhdfsd_8h.html#struct__cache__set" title=" " alt="" coords="255,183,344,208"/>
+<area shape="poly" id="edge7_Node000003_Node000002" title=" " alt="" coords="412,136,393,161,370,176,345,186,343,181,367,171,390,157,408,132"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="319,170,352,141,393,118,395,122,355,146,323,174"/>
+<area shape="rect" id="Node000004" href="$bdm_8h.html#structblock__device" title=" " alt="" coords="5,94,103,120"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="104,123,266,180,264,185,102,128"/>
+<area shape="rect" id="Node000005" href="$usbhdfsd_8h.html#struct__cache__record" title=" " alt="" coords="246,94,352,120"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="302,135,302,182,297,182,297,135"/>
+<area shape="rect" id="Node000006" href="$struct_s_b_p2_device.html" title=" " alt="" coords="126,94,222,120"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="205,126,283,180,280,184,202,131"/>
+<area shape="rect" id="Node000007" href="$structscsi__interface.html" title=" " alt="" coords="246,5,348,31"/>
+<area shape="poly" id="edge8_Node000002_Node000007" title=" " alt="" coords="328,38,405,91,402,96,325,42"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="269,42,193,96,190,91,266,38"/>
+<area shape="rect" id="Node000008" href="$struct__cbw__packet.html" title=" " alt="" coords="612,94,710,120"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="633,131,557,184,554,180,630,126"/>
+<area shape="rect" id="Node000009" href="$struct__csw__packet.html" title=" " alt="" coords="489,94,587,120"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="541,135,541,182,535,182,535,135"/>
+</map>

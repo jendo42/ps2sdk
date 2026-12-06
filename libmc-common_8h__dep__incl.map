@@ -1,0 +1,25 @@
+<map id="common/include/libmc&#45;common.h" name="common/include/libmc&#45;common.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="374,5,525,46"/>
+<area shape="rect" id="Node000002" href="$libmc_8h.html" title=" " alt="" coords="264,94,442,135"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="418,59,377,96,373,92,414,55"/>
+<area shape="rect" id="Node000004" href="$mcman_8h.html" title=" " alt="" coords="644,94,804,135"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="527,49,662,91,661,96,526,54"/>
+<area shape="rect" id="Node000003" href="$libmc_8c.html" title=" " alt="" coords="5,183,160,223"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="278,142,145,185,143,180,276,137"/>
+<area shape="rect" id="Node000005" href="$iop_2memorycard_2mcman_2src_2main_8c_source.html" title=" " alt="" coords="184,183,344,223"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="629,135,356,185,345,187,344,182,355,180,628,130"/>
+<area shape="rect" id="Node000006" href="$mcdev_8c_source.html" title=" " alt="" coords="368,183,528,223"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="647,142,511,185,510,180,646,137"/>
+<area shape="rect" id="Node000007" href="$mcsio2_8c_source.html" title=" " alt="" coords="552,183,712,223"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="694,147,654,184,651,180,690,143"/>
+<area shape="rect" id="Node000008" href="$ps1mc__fio_8c_source.html" title=" " alt="" coords="736,183,896,223"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="757,143,797,180,793,184,754,147"/>
+<area shape="rect" id="Node000009" href="$ps2mc__fio_8c_source.html" title=" " alt="" coords="920,183,1080,223"/>
+<area shape="poly" id="edge8_Node000004_Node000009" title=" " alt="" coords="802,137,938,180,936,185,800,142"/>
+<area shape="rect" id="Node000010" href="$iop_2memorycard_2mcserv_2src_2irx__imports_8h_source.html" title=" " alt="" coords="1104,183,1264,223"/>
+<area shape="poly" id="edge9_Node000004_Node000010" title=" " alt="" coords="820,130,1092,180,1104,182,1103,187,1091,185,819,135"/>
+<area shape="rect" id="Node000011" href="$mcserv_8h_source.html" title=" " alt="" coords="1288,183,1448,223"/>
+<area shape="poly" id="edge10_Node000004_Node000011" title=" " alt="" coords="820,122,1030,146,1276,180,1288,182,1287,187,1275,185,1029,151,819,128"/>
+<area shape="rect" id="Node000012" href="$mcserv_8c_source.html" title=" " alt="" coords="1288,271,1448,312"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="1370,239,1370,271,1365,271,1365,239"/>
+</map>

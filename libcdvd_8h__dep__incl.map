@@ -1,0 +1,28 @@
+<map id="ee/rpc/cdvd/include/libcdvd.h" name="ee/rpc/cdvd/include/libcdvd.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1179,5,1313,46"/>
+<area shape="rect" id="Node000002" href="$osd__config_8h.html" title=" " alt="" coords="748,94,893,135"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1164,46,894,101,893,96,1163,41"/>
+<area shape="rect" id="Node000011" href="$scmd_8c.html" title=" " alt="" coords="1365,190,1522,216"/>
+<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="1224,60,1214,79,1207,98,1206,116,1213,133,1236,145,1280,159,1390,187,1388,192,1279,164,1233,150,1209,136,1201,117,1202,97,1209,76,1219,58"/>
+<area shape="rect" id="Node000012" href="$libcdvd_8c.html" title=" " alt="" coords="1223,102,1389,127"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="1270,57,1300,100,1296,103,1266,60"/>
+<area shape="rect" id="Node000013" href="$ncmd_8c.html" title=" " alt="" coords="1413,102,1570,127"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="1317,49,1458,98,1456,103,1315,54"/>
+<area shape="rect" id="Node000003" href="$graph__mode_8c_source.html" title=" " alt="" coords="5,183,135,223"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="733,123,470,144,309,162,148,185,136,188,135,182,147,180,308,156,470,138,733,118"/>
+<area shape="rect" id="Node000004" href="$libosd_8c.html" title=" " alt="" coords="159,190,304,216"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="734,128,542,151,317,185,283,192,282,187,316,180,541,146,733,122"/>
+<area shape="rect" id="Node000005" href="$libosd__common_8c.html" title=" " alt="" coords="328,183,462,223"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="734,134,476,185,464,188,462,183,475,180,733,129"/>
+<area shape="rect" id="Node000006" href="$libosd__full_8c.html" title=" " alt="" coords="487,183,621,223"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="746,142,615,185,614,180,745,137"/>
+<area shape="rect" id="Node000007" href="$osd__config_8c.html" title=" " alt="" coords="645,190,818,216"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="791,148,745,192,742,188,788,144"/>
+<area shape="rect" id="Node000008" href="$osd_8c_source.html" title=" " alt="" coords="842,183,981,223"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="854,143,893,180,889,184,850,147"/>
+<area shape="rect" id="Node000009" href="$osdsrc_8c_source.html" title=" " alt="" coords="1006,183,1145,223"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="893,137,1018,180,1016,185,892,142"/>
+<area shape="rect" id="Node000010" href="$timezone_8c.html" title=" " alt="" coords="1170,190,1341,216"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="909,130,1194,187,1193,192,908,136"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="909,122,1112,145,1353,180,1390,187,1389,192,1352,185,1111,151,908,127"/>
+</map>

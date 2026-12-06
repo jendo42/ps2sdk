@@ -1,0 +1,11 @@
+<map id="ee/kernel/include/rom0_info.h" name="ee/kernel/include/rom0_info.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="269,5,421,46"/>
+<area shape="rect" id="Node000002" href="$scr__printf_8c.html" title=" " alt="" coords="5,102,170,127"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="273,54,125,103,123,98,271,49"/>
+<area shape="rect" id="Node000003" href="$graph__mode_8c_source.html" title=" " alt="" coords="194,94,323,135"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="316,59,280,95,276,92,313,55"/>
+<area shape="rect" id="Node000004" href="$osd__config_8c.html" title=" " alt="" coords="347,102,519,127"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="377,55,423,99,419,103,374,59"/>
+<area shape="rect" id="Node000005" href="$rom0__info_8c.html" title=" " alt="" coords="543,94,672,135"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="420,49,549,91,547,96,418,54"/>
+</map>

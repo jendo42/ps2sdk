@@ -1,0 +1,10 @@
+<map id="ee/kernel/include/osd_config.h" name="ee/kernel/include/osd_config.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,150,46"/>
+<area shape="rect" id="Node000002" href="$tamtypes_8h.html" title=" " alt="" coords="42,241,126,267"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,47,62,112,59,153,63,193,74,226,69,228,58,194,54,153,56,112,69,46"/>
+<area shape="rect" id="Node000003" href="$libcdvd_8h.html" title=" " alt="" coords="85,94,158,120"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="91,45,110,79,105,82,86,48"/>
+<area shape="rect" id="Node000004" href="$libcdvd-common_8h.html" title=" " alt="" coords="72,168,198,193"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="126,119,132,152,127,153,121,120"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="129,195,104,230,99,227,124,192"/>
+</map>

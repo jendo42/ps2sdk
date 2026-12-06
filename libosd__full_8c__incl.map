@@ -1,0 +1,23 @@
+<map id="ee/kernel/src/libosd_full.c" name="ee/kernel/src/libosd_full.c">
+<area shape="rect" id="Node000001" title=" " alt="" coords="162,5,297,46"/>
+<area shape="rect" id="Node000002" href="$kernel_8h.html" title=" " alt="" coords="98,94,164,120"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="207,48,160,86,156,82,204,44"/>
+<area shape="rect" id="Node000007" href="$syscallnr_8h.html" title=" " alt="" coords="188,94,271,120"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="232,46,232,78,227,78,227,46"/>
+<area shape="rect" id="Node000008" href="$osd__config_8h.html" title=" " alt="" coords="295,94,388,120"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="259,44,313,82,310,87,256,49"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,168,73,193"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="117,122,68,160,65,156,114,118"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="97,168,165,193"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="134,120,134,152,128,152,128,120"/>
+<area shape="rect" id="Node000005" href="$sifdma_8h.html" title=" " alt="" coords="166,241,237,267"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="144,118,162,140,179,166,191,197,199,225,194,227,186,198,174,169,157,143,140,122"/>
+<area shape="rect" id="Node000006" href="$tamtypes_8h.html" title=" " alt="" coords="232,315,316,341"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="215,265,253,302,249,306,212,269"/>
+<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="337,121,315,169,294,239,281,300,276,299,289,238,310,167,332,119"/>
+<area shape="rect" id="Node000009" href="$libcdvd_8h.html" title=" " alt="" coords="324,168,396,193"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="347,119,356,152,351,153,342,121"/>
+<area shape="rect" id="Node000010" href="$libcdvd-common_8h.html" title=" " alt="" coords="310,241,437,267"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="365,193,371,225,366,226,360,194"/>
+<area shape="poly" id="edge11_Node000010_Node000006" title=" " alt="" coords="358,270,305,308,302,303,355,265"/>
+</map>
