@@ -11,6 +11,7 @@
  */
 //---------------------------------------------------------------------------
 #include <errno.h>
+#include <intrman.h>
 #include <iomanX.h>
 #include <stdio.h>
 
@@ -27,6 +28,10 @@
 
 //#define DEBUG  //comment out this line when not debugging
 #include "module_debug.h"
+
+#if !FF_USE_FASTSEEK
+#error "FF_USE_FASTSEEK must be 1 in FatFs ffconf.h: re-run download_dependencies.sh"
+#endif
 
 fatfs_fs_driver_mount_info fs_driver_mount_info[FF_VOLUMES];
 
@@ -336,6 +341,76 @@ static DIR *fs_find_free_dir_structure(void)
 }
 
 //---------------------------------------------------------------------------
+// Fast seek support (FatFs cluster link map table)
+//---------------------------------------------------------------------------
+
+// Initial link map table size in DWORDs: 256 bytes is the IOP sysmem allocation
+// granularity and holds up to 31 fragments.
+#define FS_LINKMAP_INITIAL_ITEMS 64
+
+static DWORD *fs_linkmap_alloc(DWORD items)
+{
+    DWORD *tbl;
+    int OldState;
+
+    CpuSuspendIntr(&OldState);
+    tbl = AllocSysMemory(ALLOC_FIRST, items * sizeof(DWORD), NULL);
+    CpuResumeIntr(OldState);
+
+    if (tbl != NULL)
+        tbl[0] = items;
+    return tbl;
+}
+
+static void fs_free_linkmap(FIL *file)
+{
+    int OldState;
+
+    if (file->cltbl == NULL)
+        return;
+
+    CpuSuspendIntr(&OldState);
+    FreeSysMemory(file->cltbl);
+    CpuResumeIntr(OldState);
+
+    file->cltbl = NULL;
+}
+
+// Builds the cluster link map table for the file, switching FatFs to fast seek mode.
+// Only to be used on files opened without write access: in fast seek mode
+// f_write() cannot extend the file. On failure the file stays in normal seek mode.
+static void fs_build_linkmap(FIL *file)
+{
+    FRESULT res;
+    DWORD need;
+
+    file->cltbl = fs_linkmap_alloc(FS_LINKMAP_INITIAL_ITEMS);
+    if (file->cltbl == NULL)
+        return;
+
+    res = f_lseek(file, CREATE_LINKMAP);
+    if (res == FR_NOT_ENOUGH_CORE) {
+        // cltbl[0] now holds the required table size
+        need = file->cltbl[0];
+        fs_free_linkmap(file);
+        M_DEBUG("%s: fragmented file, need %u items\n", __func__, (unsigned int)need);
+
+        file->cltbl = fs_linkmap_alloc(need);
+        if (file->cltbl == NULL)
+            return;
+        res = f_lseek(file, CREATE_LINKMAP);
+    }
+
+    if (res != FR_OK) {
+        M_DEBUG("%s: failed (%d), using normal seek\n", __func__, res);
+        fs_free_linkmap(file);
+        return;
+    }
+
+    M_DEBUG("%s: link map uses %u items\n", __func__, (unsigned int)file->cltbl[0]);
+}
+
+//---------------------------------------------------------------------------
 static int fs_open(iop_file_t *fd, const char *name, int flags, int mode)
 {
     M_DEBUG("%s: %s flags=%X mode=%X\n", __func__, name, flags, mode);
@@ -361,6 +436,7 @@ static int fs_open(iop_file_t *fd, const char *name, int flags, int mode)
         _fs_unlock();
         return -EMFILE;
     }
+    ((FIL *)fd->privdata)->cltbl = NULL;
 
     // translate mode
     if (flags & O_RDONLY)
@@ -397,7 +473,9 @@ static int fs_close(iop_file_t *fd)
     _fs_lock();
 
     if (fd->privdata) {
-        ret = f_close(fd->privdata);
+        FIL *file = (FIL *)(fd->privdata);
+        fs_free_linkmap(file);
+        ret = f_close(file);
         fd->privdata = NULL;
     }
 
@@ -430,6 +508,16 @@ s64 fs_lseek64(iop_file_t *fd, s64 offset, int whence)
             off = file->obj.objsize + offset;
             break;
     }
+
+    // CREATE_LINKMAP is a special offset for FatFs, never pass it through as a seek target.
+    if (off == CREATE_LINKMAP) {
+        _fs_unlock();
+        return -EINVAL;
+    }
+
+    // Lazily enable fast seek for read-only files on the first non-trivial seek.
+    if (off != 0 && file->cltbl == NULL && !(file->flag & FA_WRITE))
+        fs_build_linkmap(file);
 
     res = f_lseek(file, off);
 
@@ -711,6 +799,21 @@ static int get_frag_list(FIL *file, void *rdata, unsigned int rdatalen)
     struct block_device* bd = fatfs_fs_driver_get_mounted_bd_from_index(file->obj.fs->pdrv);
     if (bd == NULL)
         return -ENXIO;
+
+    // In fast seek mode the fragments are already known: (length, start cluster) pairs
+    // after the item count, terminated by a zero length.
+    if (file->cltbl != NULL) {
+        const DWORD *tbl = file->cltbl + 1;
+        while (tbl[0] != 0) {
+            if (iFragCount < iMaxFragments) {
+                f[iFragCount].sector = clst2sect(file->obj.fs, tbl[1]) + bd->sectorOffset;
+                f[iFragCount].count  = tbl[0] * file->obj.fs->csize;
+            }
+            iFragCount++;
+            tbl += 2;
+        }
+        return iFragCount;
+    }
 
     DWORD iClusterStart = file->obj.sclust;
     DWORD iClusterCurrent = iClusterStart;

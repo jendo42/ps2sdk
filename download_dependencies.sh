@@ -34,3 +34,9 @@ if test ! -d "$FATFS_REPO_FOLDER"; then
 else
   (cd "$FATFS_REPO_FOLDER" && git fetch origin && git reset --hard "origin/${FATFS_BRANCH_NAME}" && git checkout "$FATFS_BRANCH_NAME" && cd - )|| exit 1
 fi
+
+## Adjust FatFs configuration for bdmfs_fatfs (re-applied after every clone/reset)
+FATFS_CONF="$FATFS_REPO_FOLDER/source/include/ffconf.h"
+# Enable fast seek (cluster link map table) used by bdmfs_fatfs for read-only files
+sed -i 's/^#define[[:space:]]\+FF_USE_FASTSEEK[[:space:]]\+0/#define FF_USE_FASTSEEK\t1/' "$FATFS_CONF" || exit 1
+grep -q '^#define[[:space:]]\+FF_USE_FASTSEEK[[:space:]]\+1' "$FATFS_CONF" || { echo "Failed to enable FF_USE_FASTSEEK in $FATFS_CONF"; exit 1; }
