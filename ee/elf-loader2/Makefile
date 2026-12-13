@@ -21,7 +21,9 @@ include $(PS2SDKSRC)/ee/Rules.release
 $(PS2SDKSRC)/tools/bin2c/bin/bin2c: $(PS2SDKSRC)/tools/bin2c
 	$(MAKEREC) $<
 
-src/ldrsrc/bin/ldrsrc.bin:
+# Rebuild the stub when its sources change: without prerequisites an existing
+# (possibly stale) stub would be reused forever and embedded with bin2c.
+src/ldrsrc/bin/ldrsrc.bin: $(wildcard $(PS2SDKSRC)/ee/elf-loader2/src/ldrsrc/src/* $(PS2SDKSRC)/ee/elf-loader2/src/ldrsrc/include/* $(PS2SDKSRC)/ee/elf-loader2/src/ldrsrc/linkfile $(PS2SDKSRC)/ee/elf-loader2/src/ldrsrc/Makefile)
 	$(MAKEREC) src/ldrsrc
 
 $(EE_OBJS_DIR)ldrsrc.c: src/ldrsrc/bin/ldrsrc.bin $(PS2SDKSRC)/tools/bin2c/bin/bin2c

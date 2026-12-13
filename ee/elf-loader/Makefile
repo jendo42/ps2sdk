@@ -16,7 +16,9 @@ include $(PS2SDKSRC)/ee/Rules.release
 $(PS2SDKSRC)/tools/bin2c/bin/bin2c: $(PS2SDKSRC)/tools/bin2c
 	$(MAKEREC) $<
 
-src/loader/bin/loader.elf:
+# Rebuild the stub when its sources change: without prerequisites an existing
+# (possibly stale) stub would be reused forever and embedded with bin2c.
+src/loader/bin/loader.elf: $(wildcard $(PS2SDKSRC)/ee/elf-loader/src/loader/src/* $(PS2SDKSRC)/ee/elf-loader/src/loader/include/* $(PS2SDKSRC)/ee/elf-loader/src/loader/linkfile $(PS2SDKSRC)/ee/elf-loader/src/loader/Makefile)
 	$(MAKEREC) src/loader
 
 $(EE_OBJS_DIR)loader.c: src/loader/bin/loader.elf $(PS2SDKSRC)/tools/bin2c/bin/bin2c
